@@ -23,3 +23,15 @@ On Windows copy .env.example to .env and create an empty database/database.sqlit
 - tests/Feature — oversell, receipt and sale scenarios
 
 The movement ledger tracks inventory transaction values, not double-entry accounting. This local demo is not a full ERP: login, role permissions, invoices, branches, journals and production deployment are future work. Do not expose the unauthenticated demo publicly. AI-assisted starter; tests provided, PHP runtime was not available in the creation environment.
+
+## Continuous integration
+
+[![CI](https://github.com/may786/enterprise-erp-system/actions/workflows/ci.yml/badge.svg)](https://github.com/may786/enterprise-erp-system/actions/workflows/ci.yml)
+
+The GitHub Actions workflow is configured for pushes, pull requests and manual runs. To reproduce the automated verification locally after satisfying the setup prerequisites:
+
+```sh
+composer test
+```
+
+A configured workflow is not evidence that a run succeeded; check the Actions tab for the latest result. This repository is a portfolio demonstration, not a production deployment.
